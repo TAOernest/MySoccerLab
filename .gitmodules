@@ -1,0 +1,18 @@
+[submodule "third_party/tracklab"]
+	path = third_party/tracklab
+	url = https://github.com/TrackingLaboratory/tracklab.git
+[submodule "third_party/sn-gamestate"]
+	path = third_party/sn-gamestate
+	url = https://github.com/SoccerNet/sn-gamestate.git
+[submodule "third_party/sn-spotting"]
+	path = third_party/sn-spotting
+	url = https://github.com/SoccerNet/sn-spotting.git
+[submodule "third_party/sn-calibration"]
+	path = third_party/sn-calibration
+	url = https://github.com/SoccerNet/sn-calibration.git
+[submodule "third_party/soccer-analytics-yolov8"]
+	path = third_party/soccer-analytics-yolov8
+	url = https://github.com/Ayan-OP/Soccer-Analytics.git
+[submodule "third_party/football_analysis"]
+	path = third_party/football_analysis
+	url = https://github.com/mradovic38/football_analysis.git

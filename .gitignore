@@ -1,0 +1,37 @@
+﻿# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+.venv*/
+env*/
+*.egg-info/
+
+# Data & Models
+/data/
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.pkl
+*.parquet
+*.json
+*.log
+*.pth
+*.pt
+*.onnx
+*.ckpt
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / Editors
+.vscode/
+.idea/
+*.code-workspace

@@ -1,0 +1,20 @@
+﻿[project]
+name = "MySoccerLab"
+version = "0.1.0"
+description = "Monorepo for football analytics and event detection."
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "opencv-python",
+    "ultralytics",
+    "supervision",
+    "pyyaml",
+    "tqdm",
+    "pytest"
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
