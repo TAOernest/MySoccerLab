@@ -1,0 +1,5 @@
+# Configuration for the possession debouncer
+possession:
+  enter_frames: 5
+  exit_frames: 3
+  max_dist: 2.0
