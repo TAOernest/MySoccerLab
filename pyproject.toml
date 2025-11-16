@@ -12,7 +12,8 @@ dependencies = [
     "supervision",
     "pyyaml",
     "tqdm",
-    "pytest"
+    "pytest",
+    "scipy"
 ]
 
 [build-system]

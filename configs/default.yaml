@@ -3,3 +3,24 @@ possession:
   enter_frames: 5
   exit_frames: 3
   max_dist: 2.0
+
+# Configuration for event detection rules
+event_detection:
+  pass_acceleration_threshold: 2.5
+  shot_acceleration_threshold: 10.0 # Restored original value
+  fps: 25 # Frames per second
+
+# Configuration for Savitzky-Golay filter
+savgol_filter:
+  window_length: 9
+  polyorder: 3
+
+# Configuration for field geometry
+field_geometry:
+  # Goal posts for each team, with two posts defining the goal line
+  goal_posts_A: # Goal on the left, defended by Team A
+    - [-52.5, -3.66]
+    - [-52.5, 3.66]
+  goal_posts_B: # Goal on the right, defended by Team B
+    - [52.5, -3.66]
+    - [52.5, 3.66]
